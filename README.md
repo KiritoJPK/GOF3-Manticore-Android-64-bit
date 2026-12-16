@@ -2,7 +2,7 @@
 
 # Galaxy on Fire 3 Manticore — Offline Android 64-bit
 
-**Galaxy on Fire 3 Manticore running offline on modern 64-bit Android devices.**
+**Galaxy on Fire 3 Manticore running offline on modern 64-bit Android devices. For 32-bit, take a look at [this project](https://github.com/JoelmirSoares/Galaxy-on-Fire-3-Manticore-32-bit).**
 
 [![Discord](https://dcbadge.limes.pink/api/server/N4F4aMQ6XP?style=flat)](https://discord.com/invite/N4F4aMQ6XP)
 [![X (Twitter)](https://img.shields.io/twitter/follow/KiritoJPK?style=flat&logo=x)](https://twitter.com/KiritoJPK)
